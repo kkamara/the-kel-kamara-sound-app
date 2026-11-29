@@ -4,10 +4,6 @@ import { makeStyles, Card, CardContent, Grid, Typography } from '@material-ui/co
 import EqualizerIcon from '@material-ui/icons/Equalizer';
 import RadioIcon from '@material-ui/icons/Radio';
 
-import timesRadioImage from "../../../../assets/images/radios/timesradio.png";
-import lbcRadioImage from "../../../../assets/images/radios/lbc.png";
-import bbcWorldServiceRadioImage from "../../../../assets/images/radios/bbcworldservice.jpg";
-
 import "./TalkingRadioCard.scss";
 
 const useStyles = makeStyles((theme) => ({
@@ -44,45 +40,16 @@ const TalkingRadioCard = (props) => {
                         </Typography>
                     </Grid>
                     <Grid item>
-                        <a 
-                            target="_blank"
-                            className="js-popupPlayer timesAudioPlayer" 
-                            href="https://ukradiolive.com/times-radio#server888" 
-                            title="Start online radio!"
-                        >
-                            <img 
-                                width="70px"
-                                src={timesRadioImage}
-                                title="Start online radio!" 
-                                alt="Start online radio!"
-                            />
-                        </a>
-                        <a 
-                            target="_blank"
-                            className="js-popupPlayer lbcAudioPlayer" 
-                            href="https://ukradiolive.com/lbc-97-3#server359" 
-                            title="Start online radio!"
-                        >
-                            <img 
-                                width="70px"
-                                src={lbcRadioImage}
-                                title="Start online radio!" 
-                                alt="Start online radio!"
-                            />
-                        </a>
-                        <a
-                            target="_blank"
-                            className="js-popupPlayer bbcWorldServiceAudioPlayer" 
-                            href="https://ukradiolive.com/bbc-world-service#server1142" 
-                            title="Start online radio!"
-                        >
-                            <img 
-                                width="70px"
-                                src={bbcWorldServiceRadioImage}
-                                title="Start online radio!" 
-                                alt="Start online radio!"
-                            />
-                        </a>
+                        <p>
+                            Listen live to GB News at&nbsp;
+                            <a
+                                href="https://www.youtube.com/@GBNewsOnline"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                GB News YouTube Channel
+                            </a>.
+                        </p>
                     </Grid>
                     <Grid item>
                         <Typography variant="h2" style={{ color: color }}>
