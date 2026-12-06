@@ -40,16 +40,7 @@ const TalkingRadioCard = (props) => {
                         </Typography>
                     </Grid>
                     <Grid item>
-                        <p>
-                            Listen live to GB News at&nbsp;
-                            <a
-                                href="https://www.youtube.com/@GBNewsOnline"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-                                GB News YouTube Channel
-                            </a>.
-                        </p>
+                        There are no talking radios to display at the moment.
                     </Grid>
                     <Grid item>
                         <Typography variant="h2" style={{ color: color }}>

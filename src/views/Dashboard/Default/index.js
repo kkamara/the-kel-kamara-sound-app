@@ -21,7 +21,7 @@ import {
   MusicRadioSoundCard,
   MusicRadioSoundCard2,
   MusicRadioCard,
-  TalkingRadioCard,
+//   TalkingRadioCard,
   ApexChartCard,
 } from './SoundCard';
 
@@ -151,14 +151,14 @@ const Default = () => {
                             </Grid>
                         </Grid>
                     </Grid>
-                    <Grid item lg={4} xs={12}>
+                    {/* <Grid item lg={4} xs={12}>
                         <TalkingRadioCard
                             secondary="Page Views"
                             color={theme.palette.success.main}
                             iconPrimary={DescriptionTwoTone}
                             iconFooter={TrendingUpIcon}
                         />
-                    </Grid>
+                    </Grid> */}
                 </Grid>
             </Grid>
             {/* <Grid item xs={12}>
