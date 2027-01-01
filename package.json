@@ -87,6 +87,14 @@
     "sass-vars-to-js-loader": "^2.1.1",
     "wait-on": "^7.0.1"
   },
+  "resolutions": {
+    "**/extract-zip/yauzl": "3.4.0"
+  },
+  "overrides": {
+    "extract-zip": {
+      "yauzl": "3.4.0"
+    }
+  },
   "eslintConfig": {
     "extends": [
       "react-app",
