@@ -37,6 +37,9 @@
   yarn
 ```
 
+The ZIP reader used by Electron's installer is overridden to support Node 26.
+Yarn may warn that this version is outside the installer's declared range.
+
 ## Usage
 
 ```bash
